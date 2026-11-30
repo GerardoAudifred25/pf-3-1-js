@@ -66,6 +66,15 @@ Para probar el correcto funcionamiento de tu programa debes ejecutar las pruebas
 ```bash
   npm run test
 ```
+
+**Si te dice que no encuentra vitest**
+
+ejecuta lo siguiente en tu terminal
+
+```bash
+  npm install vitest
+```
+
 **Casos de prueba**
 
 La función addTwoNumbers debería mostrar en consola 5 en la suma de 2 + 3
